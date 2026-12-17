@@ -8,7 +8,7 @@ button:
           id: exc_red_alert
 
 media_player:
-  - id: !extend speaker_media_player
+  - id: !extend external_media_player
     files:
       - id: red_alert_sound
         file: ${red_alert_sound_file}
