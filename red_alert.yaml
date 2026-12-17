@@ -1,4 +1,9 @@
 
+substitutions:
+  red_alert_sound_file:
+    #https://www.trekcore.com/audio/redalertandklaxons/voybluealert.mp3
+    https://www.trekcore.com/audio/redalertandklaxons/voy_redalert.mp3
+
 button:
   - platform: template
     id: red_alert_btn
